@@ -1,0 +1,41 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\sandi\\Pictures\\Y3S1\\PC assignment 3\\heat_openmp\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{04FEDE79-7CDE-4B8B-BBAA-19CF2E0A8FD2}|heat_openmp\\heat_openmp.vcxproj|C:\\Users\\sandi\\Pictures\\Y3S1\\PC assignment 3\\heat_openmp\\heat_openmp\\heat_openmp.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{04FEDE79-7CDE-4B8B-BBAA-19CF2E0A8FD2}|heat_openmp\\heat_openmp.vcxproj|solutionrelative:heat_openmp\\heat_openmp.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "heat_openmp.cpp",
+              "DocumentMoniker": "C:\\Users\\sandi\\Pictures\\Y3S1\\PC assignment 3\\heat_openmp\\heat_openmp\\heat_openmp.cpp",
+              "RelativeDocumentMoniker": "heat_openmp\\heat_openmp.cpp",
+              "ToolTip": "C:\\Users\\sandi\\Pictures\\Y3S1\\PC assignment 3\\heat_openmp\\heat_openmp\\heat_openmp.cpp",
+              "RelativeToolTip": "heat_openmp\\heat_openmp.cpp",
+              "ViewState": "AgIAACQAAAAAAAAAAAAAADoAAABHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-05-02T06:28:05.65Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

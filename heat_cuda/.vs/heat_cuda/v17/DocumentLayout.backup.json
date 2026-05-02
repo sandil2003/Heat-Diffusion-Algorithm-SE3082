@@ -1,0 +1,41 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\sandi\\Pictures\\Y3S1\\PC assignment 3\\heat_cuda\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{2F0C3326-C928-4C75-89BC-4BBE966FD321}|heat_cuda\\heat_cuda.vcxproj|C:\\Users\\sandi\\Pictures\\Y3S1\\PC assignment 3\\heat_cuda\\heat_cuda\\heat_cuda.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{2F0C3326-C928-4C75-89BC-4BBE966FD321}|heat_cuda\\heat_cuda.vcxproj|solutionrelative:heat_cuda\\heat_cuda.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "heat_cuda.cpp",
+              "DocumentMoniker": "C:\\Users\\sandi\\Pictures\\Y3S1\\PC assignment 3\\heat_cuda\\heat_cuda\\heat_cuda.cpp",
+              "RelativeDocumentMoniker": "heat_cuda\\heat_cuda.cpp",
+              "ToolTip": "C:\\Users\\sandi\\Pictures\\Y3S1\\PC assignment 3\\heat_cuda\\heat_cuda\\heat_cuda.cpp",
+              "RelativeToolTip": "heat_cuda\\heat_cuda.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-05-02T07:32:16.723Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
