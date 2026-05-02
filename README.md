@@ -1,7 +1,13 @@
 # SE3082 – Parallel Computing Assignment 03
 ## 2D Heat Diffusion Solver (5-point stencil computation)
 
+![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
+![OpenMP](https://img.shields.io/badge/OpenMP-FF8C00?style=for-the-badge&logo=openmp&logoColor=white)
+![MPI](https://img.shields.io/badge/MPI-00599C?style=for-the-badge&logo=apache-spark&logoColor=white)
+![CUDA](https://img.shields.io/badge/CUDA-76B900?style=for-the-badge&logo=nvidia&logoColor=white)
+
 This project implements a **2D Heat Diffusion Solver** using a 5-point stencil computation. The primary objective is to evaluate and compare the performance characteristics across **Serial**, **OpenMP**, **MPI**, and **CUDA** implementations.
+
 
 ---
 
