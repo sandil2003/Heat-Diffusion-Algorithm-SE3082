@@ -2,6 +2,7 @@ import React from 'react'
 import './CudaPage.css'
 import CudaHeatDiffusionVisualizer from '../components/CudaHeatDiffusionVisualizer'
 import CudaConceptOverview from '../components/CudaConceptOverview'
+import CudaGridBlockWarpVisualizer from '../components/CudaGridBlockWarpVisualizer'
 import CudaCodeExplainer from '../components/CudaCodeExplainer'
 import CudaPerformanceGraph from '../components/CudaPerformanceGraph'
 
@@ -26,6 +27,9 @@ function CudaPage({ setView }) {
         <CudaHeatDiffusionVisualizer />
         <CudaConceptOverview />
       </div>
+
+      {/* Interactive Grid, Block, Warp Visualizer */}
+      <CudaGridBlockWarpVisualizer />
 
       {/* Interactive Code Explainer */}
       <CudaCodeExplainer />

@@ -2,8 +2,8 @@ import React, { useState } from 'react'
 
 function CudaPerformanceGraph() {
   const speedupData = [
-    { config: "8x8", threadsPerBlock: 64, time: 0.0013, speedup: 3531, rating: "Sub-Optimal Occupancy", comment: "An 8x8 block size (64 threads) is relatively small, which reduces the GPU scheduler's ability to hide memory latency. However, it still achieves a massive speedup compared to serial execution." },
-    { config: "16x16", threadsPerBlock: 256, time: 0.0175, speedup: 262, rating: "Coalescing & Latency Bottleneck", comment: "The 16x16 block size (256 threads) shows a significant performance dip here. This is often caused by cache misses or suboptimal memory coalescing patterns on certain matrix bounds." },
+    { config: "8x8", threadsPerBlock: 64, time: 0.0013, speedup: 3531, rating: "Agile Scheduling & Cache Locality", comment: "Ultra-lightweight 8x8 blocks (64 threads) enable the hardware scheduler to instantly drop fresh work into Streaming Multiprocessors (SMs), avoiding idle time. Furthermore, a row of 8 double-precision elements (64 bytes) allows two full rows to fit perfectly within a single 128-byte hardware cache line, yielding superior L1 cache locality." },
+    { config: "16x16", threadsPerBlock: 256, time: 0.0175, speedup: 262, rating: "Scheduling & L1 Cache Bottleneck", comment: "Heavy, clumsy 16x16 blocks (256 threads) bottleneck SMs when threads stall waiting for data. Additionally, the wide 16-element footprint (128 bytes per row for double-precision) forces memory requests to scatter across different neighborhoods, causing frequent L1 cache evictions and cache misses." },
     { config: "32x32", threadsPerBlock: 1024, time: 0.0010, speedup: 4591, rating: "Maximum GPU Occupancy", comment: "The 32x32 configuration (1024 threads per block) achieves peak performance and the highest speedup of 4591x. It fully saturates the CUDA streaming multiprocessors (SMs) and utilizes maximum execution hardware." }
   ]
 
